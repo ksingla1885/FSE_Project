@@ -1,0 +1,42 @@
+{
+  "_id": "6a046819a78de3bc2c05f698",
+  "admin": "6a04636ca3fa2bf4fcaaef68",
+  "name": "Hawkers",
+  "images": [
+    "/uploads/images-1778674259654.jpg"
+  ],
+  "brand": "Crocs",
+  "category": "Men",
+  "description": "easy to access",
+  "rating": 0,
+  "numReviews": 0,
+  "price": 20,
+  "sizes": [
+    {
+      "size": "5",
+      "countInStock": 20,
+      "_id": "6a046819a78de3bc2c05f699"
+    },
+    {
+      "size": "7",
+      "countInStock": 10,
+      "_id": "6a046a56de6b7adf4d671b01"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Black",
+      "hex": "#000000",
+      "_id": "6a046819a78de3bc2c05f69a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#e18b51",
+      "_id": "6a046a56de6b7adf4d671b03"
+    }
+  ],
+  "reviews": [],
+  "createdAt": "2026-05-13T12:01:29.080Z",
+  "updatedAt": "2026-05-13T12:11:02.078Z",
+  "__v": 1
+}

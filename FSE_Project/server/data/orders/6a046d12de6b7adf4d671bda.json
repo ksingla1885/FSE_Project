@@ -1,0 +1,31 @@
+{
+  "shippingAddress": {
+    "address": "Chitkara",
+    "city": "patiala",
+    "postalCode": "140401",
+    "country": "india"
+  },
+  "_id": "6a046d12de6b7adf4d671bda",
+  "user": "6a046b19de6b7adf4d671ba0",
+  "orderItems": [
+    {
+      "name": "Hawkers",
+      "qty": 1,
+      "image": "/uploads/images-1778674259654.jpg",
+      "price": 20,
+      "size": "5",
+      "color": "Black",
+      "product": "6a046819a78de3bc2c05f698",
+      "_id": "6a046d12de6b7adf4d671bdb"
+    }
+  ],
+  "paymentMethod": "cash",
+  "totalPrice": 32,
+  "status": "Delivered",
+  "isPaid": false,
+  "isDelivered": true,
+  "createdAt": "2026-05-13T12:22:43.002Z",
+  "updatedAt": "2026-05-13T12:31:36.692Z",
+  "__v": 0,
+  "deliveredAt": "2026-05-13T12:31:36.690Z"
+}
